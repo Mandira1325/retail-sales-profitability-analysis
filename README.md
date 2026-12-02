@@ -2,6 +2,7 @@
 Developed an interactive Excel dashboard to analyze retail sales, profitability, category performance, and regional trends. Performed data cleaning, transformation, KPI reporting, and data visualization using Pivot Tables, Waterfall, Pie, Column, and Map Charts to generate actionable business insights.
 # Retail Sales & Profitability Analysis Dashboard
 <img width="805" height="297" alt="Ecommerce Dashboard SS" src="https://github.com/user-attachments/assets/1c8bc72f-eeec-49c4-8dbd-b390a5c30ba2" />
+  
 ## Overview
 
 This project focuses on analyzing retail sales data and building an interactive Excel dashboard to uncover insights into sales performance, profitability, customer purchasing patterns, and regional trends.
